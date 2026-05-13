@@ -1,0 +1,31 @@
+# 环境变量（包含 API Key）
+.env
+
+# 向量数据库（记忆存储）
+data/
+
+# 日志文件
+logs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
